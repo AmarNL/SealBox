@@ -1,5 +1,7 @@
 # SealBox
 
+> **Guide & Preview:** [amarnl.github.io/guides/sealbox.html](https://amarnl.github.io/guides/sealbox.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 Working CLI (pure Python 3.12 stdlib, zero external dependencies)
 
 Simple, cross-platform encrypted archive & folder sealer for USB drives, NAS shares, and cloud-agnostic offline backups.
